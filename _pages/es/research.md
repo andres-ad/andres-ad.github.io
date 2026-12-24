@@ -45,6 +45,7 @@ Los genomas de los parásitos pueden revelar cómo se conectan las infecciones. 
 - **Cuerno de África:** [HAMMS](https://hamms.ahri.gov.et), vigilancia molecular de la malaria liderada por Fitsum Tadesse en el Armauer Hansen Research Institute (AHRI), Etiopía
 - **Uganda:** [IMMRSE-U2](https://www.idrc-uganda.org/project/immrse-u/), vigilancia molecular de la malaria con la Infectious Diseases Research Collaboration (IDRC) y el EPPIcenter de UCSF
 - **Personas refugiadas en Uganda:** [vigilancia molecular en comunidades refugiadas y de acogida](https://www.idrc-uganda.org/project/mms-project/), liderada por Stephen Tukwasibwe en IDRC
+- **Angola:** vigilancia de la resistencia a los antimaláricos y de la eficacia terapéutica con el Programa Nacional de Control de la Malaria (PNCM) y el Instituto Nacional de Investigação em Saúde (INIS)
 - **Sudáfrica:** vigilancia de la resistencia a los antimaláricos con Jaishree Raman en el National Institute for Communicable Diseases (NICD)
 - **En toda África:** puesta en práctica de la genómica de la malaria con Africa CDC
 - **África y Europa:** [ARMORED](https://www.mmv.org/news-resources-search/acting-treatments-fail-african-and-european-partners-launch-new-consortium), un consorcio que ayuda a los países a anticipar cómo evoluciona la resistencia a los fármacos y a encontrar respuestas costo-efectivas, con Swiss TPH (participo como observador)

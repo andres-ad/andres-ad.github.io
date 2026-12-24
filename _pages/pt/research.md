@@ -45,6 +45,7 @@ Os genomas dos parasitas podem revelar como as infeções estão ligadas. Usámo
 - **Corno de África:** [HAMMS](https://hamms.ahri.gov.et), vigilância molecular da malária liderada por Fitsum Tadesse no Armauer Hansen Research Institute (AHRI), Etiópia
 - **Uganda:** [IMMRSE-U2](https://www.idrc-uganda.org/project/immrse-u/), vigilância molecular da malária com a Infectious Diseases Research Collaboration (IDRC) e o EPPIcenter da UCSF
 - **Refugiados no Uganda:** [vigilância molecular em comunidades refugiadas e de acolhimento](https://www.idrc-uganda.org/project/mms-project/), liderada por Stephen Tukwasibwe na IDRC
+- **Angola:** vigilância da resistência aos antimaláricos e da eficácia terapêutica com o Programa Nacional de Controlo da Malária (PNCM) e o Instituto Nacional de Investigação em Saúde (INIS)
 - **África do Sul:** vigilância da resistência aos antimaláricos com Jaishree Raman no National Institute for Communicable Diseases (NICD)
 - **Em toda a África:** aplicação prática da genómica da malária com o Africa CDC
 - **África e Europa:** [ARMORED](https://www.mmv.org/news-resources-search/acting-treatments-fail-african-and-european-partners-launch-new-consortium), um consórcio que ajuda os países a antecipar a evolução da resistência aos medicamentos e a encontrar respostas custo-efetivas, com o Swiss TPH (participo como observador)
