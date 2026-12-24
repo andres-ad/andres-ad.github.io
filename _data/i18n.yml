@@ -1,0 +1,46 @@
+# Interface text for each language. Page text lives in _pages/, _pages/es/ and _pages/pt/.
+en:
+  label: English
+  prefix: ""
+  news: news
+  filter: Type to filter
+  all_authors: all N authors
+  cofirst: Co-first authors
+  cosenior: Co-senior authors
+  contact_note: Email is the best way to reach me.
+  theme: Change theme
+  footer: >-
+    Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
+    Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
+    Built with the help of AI (<a href="https://claude.com/claude-code" target="_blank">Claude</a>).
+  months: [Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec]
+es:
+  label: Español
+  prefix: /es
+  news: noticias
+  filter: Escribe para filtrar
+  all_authors: los N autores
+  cofirst: Primera autoría compartida
+  cosenior: Última autoría compartida
+  contact_note: El correo electrónico es la mejor forma de contactarme.
+  theme: Cambiar el tema
+  footer: >-
+    Creado con <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> y el tema <a href="https://github.com/alshedivat/al-folio">al-folio</a>.
+    Alojado en <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
+    Hecho con ayuda de IA (<a href="https://claude.com/claude-code" target="_blank">Claude</a>).
+  months: [ene, feb, mar, abr, may, jun, jul, ago, sep, oct, nov, dic]
+pt:
+  label: Português
+  prefix: /pt
+  news: notícias
+  filter: Escreva para filtrar
+  all_authors: os N autores
+  cofirst: Primeira autoria partilhada
+  cosenior: Última autoria partilhada
+  contact_note: O email é a melhor forma de me contactar.
+  theme: Mudar o tema
+  footer: >-
+    Criado com <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> e o tema <a href="https://github.com/alshedivat/al-folio">al-folio</a>.
+    Alojado no <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
+    Feito com a ajuda de IA (<a href="https://claude.com/claude-code" target="_blank">Claude</a>).
+  months: [jan, fev, mar, abr, mai, jun, jul, ago, set, out, nov, dez]

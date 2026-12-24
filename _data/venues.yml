@@ -1,0 +1,3 @@
+# Preprints get their own badge color; journals use the theme color.
+bioRxiv: { color: "#5f6b3a" }
+Zenodo: { color: "#5f6b3a" }

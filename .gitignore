@@ -1,0 +1,25 @@
+
+# Python bytecode from bin/ helper scripts
+*.pyc
+.DS_store
+.bundle
+.bundle/
+.idea
+.jekyll-cache
+.jekyll-cache/
+.jekyll-metadata
+.ruby-version
+.sass-cache
+.tweet-cache
+.venv
+__pycache__/
+_site
+_site/
+al-folio-upgrade-report.md
+assets/libs/
+assets/rendercv/rendercv_output/*.typ
+node_modules/
+output/playwright/
+test-results/
+vendor
+vendor/

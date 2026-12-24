@@ -1,0 +1,292 @@
+---
+# Same as al_folio_core's main.scss, plus the site styles at the end.
+---
+@charset "utf-8";
+
+@use "sass:math";
+@use "sass:string";
+@use "variables" with (
+  $max-content-width: {{ site.max_width | default:  "930px" }}
+);
+
+@use "themes";
+@use "layout";
+@use "typography";
+@use "navbar";
+@use "footer";
+@use "blog";
+@use "publications";
+@use "components";
+@use "utilities";
+@use "tabs";
+@use "teachings";
+@use "typograms";
+
+/* ---- Site styles ---- */
+body {
+  font-family: "Source Sans 3", "Source Sans Pro", Arial, sans-serif;
+  font-size: 1.125rem;
+  font-weight: 400;
+}
+.post-title .font-weight-bold,
+.navbar-brand .font-weight-bold {
+  font-weight: inherit !important;
+}
+.profile .more-info {
+  font-family: inherit;
+}
+
+/* Earth palette: moss, ochre, clay and sand. */
+:root {
+  --global-theme-color: #9a4420;
+  --global-hover-color: #9a4420;
+  --global-bg-color: #fcf9f2;
+  --global-card-bg-color: #fcf9f2;
+  --global-text-color: #2b2720;
+  --deep: #38422a;
+  --band: #f0e2c4;
+  --pattern: url("../img/haplotypes-light.svg");
+  --heading: #4d5a2c;
+  --band-text: #38301f;
+}
+html[data-theme="dark"] {
+  --global-theme-color: #e8a468;
+  --global-hover-color: #e8a468;
+  --global-bg-color: #1f1b15;
+  --global-card-bg-color: #2a251c;
+  --global-text-color: #ece4d4;
+  --deep: #2b331f;
+  --band: #352d1f;
+  --pattern: url("../img/haplotypes-dark.svg");
+  --heading: #c3cc92;
+  --band-text: #f6ecd8;
+}
+
+body {
+  overflow-x: clip;
+}
+#navbar.navbar {
+  background-color: var(--deep);
+  opacity: 1;
+  border-bottom: 0;
+
+  .navbar-brand,
+  .navbar-brand span,
+  .nav-link,
+  .nav-link span,
+  .nav-link i,
+  .search-icon,
+  #light-toggle,
+  #light-toggle i::before,
+  #light-toggle i::after,
+  #light-toggle i {
+    color: #ffffff !important;
+  }
+  .nav-item.active > .nav-link {
+    color: #f0c27a !important;
+  }
+  .languages {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+    margin-left: 0.5rem;
+
+    .nav-link {
+      padding-left: 0;
+      padding-right: 0;
+    }
+    img {
+      display: block;
+      width: 22px;
+      height: 16px;
+      border-radius: 2px;
+      opacity: 0.7;
+    }
+    a:hover img,
+    a[aria-current] img {
+      opacity: 1;
+    }
+    a[aria-current] img {
+      outline: 2px solid #f0c27a;
+      outline-offset: 2px;
+    }
+  }
+  .navbar-toggler .icon-bar {
+    background-color: #ffffff;
+  }
+}
+/* The theme gives tables, some badges and BibTeX keys fixed colors that vanish in one of the two modes */
+.table,
+.table-dark {
+  color: var(--global-text-color);
+  background-color: transparent;
+}
+.publications abbr[style] {
+  color: #ffffff;
+
+  div,
+  a {
+    color: #ffffff;
+  }
+}
+html[data-theme="dark"] {
+  .highlight .nc {
+    color: #8fb8dc;
+  }
+  .bibsearch-form-input {
+    background-color: var(--global-card-bg-color);
+    color: var(--global-text-color);
+
+    &::placeholder {
+      color: #b9ae98;
+    }
+  }
+}
+/* Seven tabs and the flags need a wide window, so tablets get the same folded menu as phones */
+@media (max-width: 991.98px) {
+  #navbar.navbar {
+    .container {
+      flex-wrap: wrap;
+      justify-content: space-between;
+    }
+    .navbar-toggler-main {
+      display: block;
+      margin-left: auto;
+    }
+    .navbar-collapse-main {
+      flex-basis: 100%;
+      text-align: left;
+    }
+    .navbar-collapse-main:not(.show) {
+      display: none !important;
+    }
+    .navbar-menu-list {
+      flex-direction: column;
+      align-items: flex-start;
+      width: 100%;
+      margin-left: 0;
+    }
+    .languages {
+      margin-left: 0;
+      padding-left: 2px;
+    }
+  }
+}
+#navbar .nav-link,
+#navbar .navbar-brand {
+  white-space: nowrap;
+}
+/* Full-width band behind each page title: rows are samples, columns are loci, colors are alleles */
+.post > .post-header {
+  margin: -3rem calc(50% - 50vw) 2.5rem;
+  padding: 3.5rem calc(50vw - 50%) 8.25rem;
+  box-shadow: 0 -2rem 0 var(--band);
+  background: var(--band) var(--pattern) center bottom 3px / auto 100px repeat-x;
+
+  .post-title,
+  .post-title span,
+  .desc,
+  .post-description {
+    color: var(--band-text);
+  }
+  .post-title {
+    margin-bottom: 0;
+    font-weight: 400;
+  }
+  .desc {
+    margin: 0.4rem 0 0;
+    font-size: 1.2rem;
+  }
+}
+.post article h2,
+.post article h2 a,
+.post article h3 {
+  color: var(--heading) !important;
+}
+footer.sticky-bottom {
+  padding: 1.5rem 0;
+  border-top: 0;
+  background: var(--deep);
+  .container {
+    color: #ffffff;
+  }
+  a {
+    color: #f0c27a;
+  }
+}
+@media (max-width: 700px) {
+  .post > .post-header {
+    padding-bottom: 5.75rem;
+    background-size: auto 60px;
+  }
+}
+
+.lead-in {
+  font-size: 1.25rem;
+  line-height: 1.55;
+}
+
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 1.5rem 0 2rem;
+}
+.post article a.button-main,
+.post article a.button-plain {
+  display: inline-block;
+  padding: 0.6rem 1.2rem;
+  border: 1px solid var(--global-theme-color);
+  border-radius: 4px;
+  text-decoration: none;
+}
+.post article a.button-main {
+  background: var(--global-theme-color);
+  color: var(--global-bg-color);
+}
+.post article a.button-plain {
+  color: var(--global-theme-color);
+}
+
+.post article h2 {
+  margin-top: 2.5rem;
+}
+.post article h3 {
+  margin-top: 1.75rem;
+  font-size: 1.25rem;
+}
+
+.post article table.funding {
+  width: 100%;
+  margin: 1rem 0 1.5rem;
+  border-collapse: collapse;
+}
+.funding th,
+.funding td {
+  padding: 0.6rem 0.75rem 0.6rem 0;
+  border-bottom: 1px solid var(--global-divider-color);
+  text-align: left;
+  vertical-align: top;
+}
+.table-scroll {
+  overflow-x: auto;
+}
+
+.publications details.authors summary {
+  cursor: pointer;
+  list-style: none;
+}
+.publications details.authors summary::-webkit-details-marker {
+  display: none;
+}
+.publications details.authors .all-authors {
+  color: var(--global-theme-color);
+  white-space: nowrap;
+}
+.publications .author-key {
+  font-size: 0.95rem;
+  opacity: 0.8;
+}
+.publications details.authors[open] {
+  padding-bottom: 0.4rem;
+}
