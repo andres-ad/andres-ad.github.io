@@ -11,7 +11,7 @@ Open tools, protocols and training for malaria genomic epidemiology that I have 
 
 ## Sequencing panels and protocols
 
-- [MAD<sup>4</sup>HatTeR protocol](https://www.protocols.io/view/mad4hatter-dexh3fj6.html) on protocols.io
+- [MAD<sup>4</sup>HatTeR and PfPHAST protocol](https://www.protocols.io/view/mad4hatter-and-pfphast-14egn779mv5d/v5) on protocols.io
 - [Step-by-step protocol for MAD<sup>4</sup>HatTeR and PfPHAST](https://eppicenter.ucsf.edu/sites/eppicenter.ucsf.edu/files/inline-files/COMPLIANT_Didactic%20SOP%20EN.pdf) (PDF), from the EPPIcenter
 
 ## Data analysis

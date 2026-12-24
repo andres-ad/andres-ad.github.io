@@ -12,7 +12,7 @@ Herramientas abiertas, protocolos y formación en epidemiología genómica de la
 
 ## Paneles de secuenciación y protocolos
 
-- [Protocolo de MAD<sup>4</sup>HatTeR](https://www.protocols.io/view/mad4hatter-dexh3fj6.html) en protocols.io
+- [Protocolo de MAD<sup>4</sup>HatTeR y PfPHAST](https://www.protocols.io/view/mad4hatter-and-pfphast-14egn779mv5d/v5) en protocols.io
 - [Protocolo paso a paso de MAD<sup>4</sup>HatTeR y PfPHAST](https://eppicenter.ucsf.edu/sites/eppicenter.ucsf.edu/files/inline-files/COMPLIANT_Didactic%20SOP%20EN.pdf) (PDF), del EPPIcenter
 
 ## Análisis de datos

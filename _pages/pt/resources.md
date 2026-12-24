@@ -12,7 +12,7 @@ Ferramentas abertas, protocolos e formação em epidemiologia genómica da malá
 
 ## Painéis de sequenciação e protocolos
 
-- [Protocolo do MAD<sup>4</sup>HatTeR](https://www.protocols.io/view/mad4hatter-dexh3fj6.html) em protocols.io
+- [Protocolo do MAD<sup>4</sup>HatTeR e do PfPHAST](https://www.protocols.io/view/mad4hatter-and-pfphast-14egn779mv5d/v5) em protocols.io
 - [Protocolo passo a passo do MAD<sup>4</sup>HatTeR e do PfPHAST](https://eppicenter.ucsf.edu/sites/eppicenter.ucsf.edu/files/inline-files/COMPLIANT_Didactic%20SOP%20EN.pdf) (PDF), do EPPIcenter
 
 ## Análise de dados
