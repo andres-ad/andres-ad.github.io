@@ -12,13 +12,13 @@ Trabajo en epidemiología genómica aplicada a la salud global. Mi objetivo es p
 
 ## Herramientas genómicas
 
-**MAD<sup>4</sup>HatTeR** es un panel multiplexado de secuenciación de amplicones para _Plasmodium falciparum_, con un _pipeline_ bioinformático y herramientas analíticas. Cubre la resistencia a fármacos y a diagnósticos, las dianas de vacunas y la diversidad genética, y funciona con gotas de sangre seca de baja densidad parasitaria. Al menos 21 laboratorios, 12 de ellos en África, generan ya datos con este panel. [Artículo](https://doi.org/10.1038/s41598-025-94716-5), [código](https://github.com/EPPIcenter/mad4hatter).
+**MAD<sup>4</sup>HatTeR** es un panel multiplexado de secuenciación de amplicones para _Plasmodium falciparum_, con un _pipeline_ bioinformático y herramientas analíticas. Cubre la resistencia a fármacos y a diagnósticos, las dianas de vacunas y la diversidad genética, y funciona con gotas de sangre seca de baja densidad parasitaria. [Artículo](https://doi.org/10.1038/s41598-025-94716-5), [código](https://github.com/EPPIcenter/mad4hatter).
 
-**PfPHAST** es un panel más pequeño y económico, derivado de MAD<sup>4</sup>HatTeR, para la vigilancia rutinaria. El trabajo fue liderado por Francis Semakuba con colegas de Uganda, y comparto la última autoría. [Preprint](https://doi.org/10.64898/2026.09.26.754026).
+**PfPHAST** es un panel más pequeño y económico, derivado de MAD<sup>4</sup>HatTeR, para la vigilancia rutinaria. [Preprint](https://doi.org/10.64898/2026.09.26.754026).
 
 **Estimación del número de copias.** También desarrollamos [código para detectar deleciones y duplicaciones de genes](https://github.com/EPPIcenter/copy-number-variation), como las de _pfhrp2_ y _pfhrp3_, a partir de datos de MAD<sup>4</sup>HatTeR y PfPHAST.
 
-**Portable Microhaplotype Object (PMO)** es un formato estándar, con software, para almacenar y compartir datos de secuenciación dirigida. Es una colaboración liderada por Nicholas Hathaway. [Preprint](https://doi.org/10.64898/2025.12.10.693568), [documentación](https://plasmogenepi.github.io/PMO_Docs/).
+**Portable Microhaplotype Object (PMO)** es un formato estándar, con software, para almacenar y compartir datos de secuenciación dirigida. Es una colaboración liderada por Nicholas Hathaway y Kathryn Murie. [Preprint](https://doi.org/10.64898/2025.12.10.693568), [documentación](https://plasmogenepi.github.io/PMO_Docs/).
 
 ## Resistencia a los antimaláricos
 

@@ -11,13 +11,13 @@ I work on applied genomic epidemiology for global health. My aim is to make mala
 
 ## Genomic tools
 
-**MAD<sup>4</sup>HatTeR** is a multiplexed amplicon sequencing panel for _Plasmodium falciparum_, with a bioinformatics pipeline and analytical tools. It covers drug and diagnostic resistance, vaccine targets and genetic diversity, and works on low-density dried blood spots. At least 21 laboratories, 12 of them in Africa, now generate data with it. [Paper](https://doi.org/10.1038/s41598-025-94716-5), [code](https://github.com/EPPIcenter/mad4hatter).
+**MAD<sup>4</sup>HatTeR** is a multiplexed amplicon sequencing panel for _Plasmodium falciparum_, with a bioinformatics pipeline and analytical tools. It covers drug and diagnostic resistance, vaccine targets and genetic diversity, and works on low-density dried blood spots. [Paper](https://doi.org/10.1038/s41598-025-94716-5), [code](https://github.com/EPPIcenter/mad4hatter).
 
-**PfPHAST** is a smaller, lower-cost panel derived from MAD<sup>4</sup>HatTeR for routine surveillance. The work was led by Francis Semakuba with colleagues in Uganda, and I am a co-senior author. [Preprint](https://doi.org/10.64898/2026.09.26.754026).
+**PfPHAST** is a smaller, lower-cost panel derived from MAD<sup>4</sup>HatTeR for routine surveillance. [Preprint](https://doi.org/10.64898/2026.09.26.754026).
 
 **Copy number estimation.** We also develop [code to detect gene deletions and duplications](https://github.com/EPPIcenter/copy-number-variation), such as those in _pfhrp2_ and _pfhrp3_, from MAD<sup>4</sup>HatTeR and PfPHAST data.
 
-**Portable Microhaplotype Object (PMO)** is a standard format, with software, for storing and sharing targeted sequencing data. It is a collaboration led by Nicholas Hathaway. [Preprint](https://doi.org/10.64898/2025.12.10.693568), [documentation](https://plasmogenepi.github.io/PMO_Docs/).
+**Portable Microhaplotype Object (PMO)** is a standard format, with software, for storing and sharing targeted sequencing data. It is a collaboration led by Nicholas Hathaway and Kathryn Murie. [Preprint](https://doi.org/10.64898/2025.12.10.693568), [documentation](https://plasmogenepi.github.io/PMO_Docs/).
 
 ## Antimalarial drug resistance
 
