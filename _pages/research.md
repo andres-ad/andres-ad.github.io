@@ -41,13 +41,14 @@ Parasite genomes can reveal how infections are connected. We have used them to e
 
 ## Collaborations
 
+- **Mozambique:** malaria molecular surveillance with the Centro de Investigação em Saúde de Manhiça (CISM), where I am a visiting researcher, the National Malaria Control Programme (NMCP) and the Instituto Nacional de Saúde (INS)
 - **Horn of Africa:** [HAMMS](https://hamms.ahri.gov.et), malaria molecular surveillance led by Fitsum Tadesse at the Armauer Hansen Research Institute (AHRI), Ethiopia
 - **Uganda:** [IMMRSE-U2](https://www.idrc-uganda.org/project/immrse-u/), malaria molecular surveillance with the Infectious Diseases Research Collaboration (IDRC) and the UCSF EPPIcenter
 - **Refugees in Uganda:** [molecular surveillance in refugee and host communities](https://www.idrc-uganda.org/project/mms-project/), led by Stephen Tukwasibwe at IDRC
 - **Angola:** surveillance of drug resistance and therapeutic efficacy with the National Malaria Control Programme (NMCP) and the National Institute for Health Research (INIS)
 - **South Africa:** antimalarial resistance surveillance with Jaishree Raman at the National Institute for Communicable Diseases (NICD)
 - **Across Africa:** putting malaria genomics into practice with Africa CDC
-- **Africa and Europe:** [ARMORED](https://www.mmv.org/news-resources-search/acting-treatments-fail-african-and-european-partners-launch-new-consortium), a consortium that helps countries anticipate how drug resistance evolves and find cost-effective ways to respond, with Swiss TPH (I am an observer)
+- **Africa and Europe:** [ARMORED](https://www.mmv.org/news-resources-search/acting-treatments-fail-african-and-european-partners-launch-new-consortium), a consortium that helps countries anticipate how drug resistance evolves and find cost-effective ways to respond, with Swiss TPH (participating as an observer)
 
 ## Earlier work
 

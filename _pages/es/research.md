@@ -42,6 +42,7 @@ Los genomas de los parásitos pueden revelar cómo se conectan las infecciones. 
 
 ## Colaboraciones
 
+- **Mozambique:** vigilancia molecular de la malaria con el Centro de Investigação em Saúde de Manhiça (CISM), donde soy investigador visitante, el Programa Nacional de Control de la Malaria (PNCM) y el Instituto Nacional de Saúde (INS)
 - **Cuerno de África:** [HAMMS](https://hamms.ahri.gov.et), vigilancia molecular de la malaria liderada por Fitsum Tadesse en el Armauer Hansen Research Institute (AHRI), Etiopía
 - **Uganda:** [IMMRSE-U2](https://www.idrc-uganda.org/project/immrse-u/), vigilancia molecular de la malaria con la Infectious Diseases Research Collaboration (IDRC) y el EPPIcenter de UCSF
 - **Personas refugiadas en Uganda:** [vigilancia molecular en comunidades refugiadas y de acogida](https://www.idrc-uganda.org/project/mms-project/), liderada por Stephen Tukwasibwe en IDRC
